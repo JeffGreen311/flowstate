@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+.env
+
+# Generated workflow outputs (not source)
+workflow.py
+flowstate/Excel*.py
+flowstate/Untitled*.py
+flowstate/*.json
+flowstate/*.csv
+flowstate/tests/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Pytest cache
+.pytest_cache/
